@@ -4,11 +4,13 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/Random-quote-generator/',
   plugins: [
     react({
       babel: {
         plugins: [['babel-plugin-react-compiler']],
       },
-    }), tailwindcss(),
+    }),
+    tailwindcss(),
   ],
 })
