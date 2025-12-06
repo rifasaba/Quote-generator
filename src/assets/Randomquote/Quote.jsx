@@ -39,7 +39,7 @@ const RandomQuote = () => {
   }
 
   return (
-   <div className="container min-h-screen flex flex-col justify-center items-center bg-gradient-from-gray-200 to-gray-400">
+  <div className="quote-container min-h-screen flex flex-col justify-center items-center">
   <h1 className="text-4xl pb-10 font-semibold">Random Quote Generator</h1>
 
   <div className="w-[450px] bg-[#ff96d3] shadow-2xl rounded-2xl p-8 flex flex-col items-center gap-6">
@@ -55,6 +55,7 @@ const RandomQuote = () => {
     </div>
   </div>
 </div>
+
 
   );
 };
